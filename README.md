@@ -286,12 +286,12 @@
 ## 📊 GitHub Statistics
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com?user=moskysarah&theme=tokyonight&hide_border=true" width="48%" />
+  <img src="https://streak-stats.demolab.com?user=moskysarah&theme=tokyonight&hide_border=true" width="100%" />
 </p>
 
-<p align="left">
+<!-- <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moskysarah&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
+</p> -->
 
 ## 💻 Technologies & Tools
 
