@@ -161,7 +161,7 @@
 <img src="https://cdn.simpleicons.org/fortinet/EE3124" width="48" alt="Fortinet" />
 </p>
 
-<table align="center" width="100%">
+<!-- <table align="center" width="100%">
 <tr>
 
 <td align="center" width="33.33%" valign="top">
@@ -210,7 +210,7 @@
 </td>
 
 </tr>
-</table>
+</table> -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,100:6CF0FF&height=3&width=1000" alt="divider" />
@@ -243,8 +243,8 @@
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/C3n7ral051nt4g3ncy/Dashboard-Voda-Daily">
-        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=C3n7ral051nt4g3ncy&repo=Dashboard-Voda-Daily&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
+      <a href="https://github.com/moskysarah/Dashboard-Voda-Daily">
+        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=Dashboard-Voda-Daily&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
       </a>
     </td>
   </tr>
