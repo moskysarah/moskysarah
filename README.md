@@ -285,8 +285,8 @@
 
 ## 📊 GitHub Statistics
 
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=moskysarah&theme=tokyonight&hide_border=true" width="100%" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=moskysarah&theme=tokyonight&hide_border=true" width="70%" />
 </p>
 
 <!-- <p align="left">
@@ -295,7 +295,7 @@
 
 ## 💻 Technologies & Tools
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,php,mysql,linux,windows,git,github,vscode" />
 </p>
 
