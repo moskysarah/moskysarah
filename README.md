@@ -220,42 +220,43 @@
 <!--                         PROJECTS                          -->
 <!-- ========================================================= -->
 
-
-<h2 align="center">⚡ Projects Featuresh2>
+<h2 align="center">⚡ Projects Features</h2>
 
 <table align="center">
   <tr>
-    <td>
-      <a href="https://github.com/moskysarah/Ndaku Proche">
+    <td align="center">
+      <a href="https://github.com/moskysarah/Ndaku-Proche">
+        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=Ndaku-Proche&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://github.com/moskysarah/HandleHawk">
         <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=HandleHawk&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
       </a>
     </td>
-    <td>
-      <a href="https://github.com/C3n7ral051nt4g3ncy/Masto">
-        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=Food Finder&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
-      </a>
-    </td>
   </tr>
+
   <tr>
-    <td>
+    <td align="center">
       <a href="https://github.com/moskysarah/E-Bourg">
         <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=E-Bourg&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
       </a>
     </td>
-    <td>
-      <a href="https://github.com/moskysarah/Model OSI">
-        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=C3n7ral051nt4g3ncy&repo=Model OSI-Python&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
+    <td align="center">
+      <a href="https://github.com/C3n7ral051nt4g3ncy/Model-OSI-Python">
+        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=C3n7ral051nt4g3ncy&repo=Model-OSI-Python&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
       </a>
     </td>
   </tr>
+
   <tr>
-    <td>
-      <a href="https://github.com/moskysarah/Apple Store">
-        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=Apple Store&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
+    <td align="center">
+      <a href="https://github.com/moskysarah/Apple-Store">
+        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=Apple-Store&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
       </a>
     </td>
-    <td>
-      <a href="https://github.com/moskysarah/Chatbox">
+    <td align="center">
+      <a href="https://github.com/C3n7ral051nt4g3ncy/OSINT-Bookmarklets">
         <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=C3n7ral051nt4g3ncy&repo=OSINT-Bookmarklets&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
       </a>
     </td>
@@ -263,6 +264,7 @@
 </table>
 
 <br>
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6C63FF,100:6CF0FF&height=3&width=1000" alt="divider" />
