@@ -48,8 +48,6 @@
 <tr>
 <td width="55%" valign="top">
 
-### 👩‍💻 Profile
-
 - 💻 **Frontend Developer**
 - 🎨 **UI/UX Designer**
 - 🛡️ **Cybersecurity Enthusiast**
