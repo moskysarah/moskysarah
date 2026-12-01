@@ -251,8 +251,8 @@
 
   <tr>
     <td align="center">
-      <a href="https://github.com/moskysarah/cyber-threat-intel-chatbot">
-        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=cyber-threat-intel-chatbot&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
+      <a href="https://github.com/moskysarah/datalearn-ai">
+        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=datalearn-ai&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
       </a>
     </td>
     <td align="center">
