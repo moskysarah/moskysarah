@@ -225,8 +225,8 @@
 <table align="center">
   <tr>
     <td align="center">
-      <a href="https://github.com/moskysarah/Ndaku-Proche">
-        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=Ndaku-Proche&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
+      <a href="https://github.com/moskysarah/Food-finder">
+        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=Food-finder&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
       </a>
     </td>
     <td align="center">
