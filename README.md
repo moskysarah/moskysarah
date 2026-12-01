@@ -147,7 +147,7 @@
 <!--                    CYBERSECURITY                          -->
 <!-- ========================================================= -->
 
-<h2 align="center">🛡️ Cybersecurity & Infrastructure</h2>
+<!-- <h2 align="center">🛡️ Cybersecurity & Infrastructure</h2>
 
 <p align="center">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" width="48" alt="Ubuntu" />
@@ -159,7 +159,7 @@
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="48" alt="PowerShell" />
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="55" alt="AWS" />
 <img src="https://cdn.simpleicons.org/fortinet/EE3124" width="48" alt="Fortinet" />
-</p>
+</p> -->
 
 <!-- <table align="center" width="100%">
 <tr>
