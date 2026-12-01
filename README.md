@@ -243,8 +243,8 @@
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/C3n7ral051nt4g3ncy/Model-OSI-Python">
-        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=C3n7ral051nt4g3ncy&repo=Model-OSI-Python&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
+      <a href="https://github.com/C3n7ral051nt4g3ncy/Dashboard-Voda-Daily">
+        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=C3n7ral051nt4g3ncy&repo=Dashboard-Voda-Daily&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
       </a>
     </td>
   </tr>
