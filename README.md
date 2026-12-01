@@ -230,8 +230,8 @@
       </a>
     </td>
     <td align="center">
-      <a href="https://github.com/moskysarah/HandleHawk">
-        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=HandleHawk&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
+      <a href="https://github.com/moskysarah/windows-admin-game">
+        <img width="350" src="https://github-readme-stats-lake-omega.vercel.app/api/pin/?username=moskysarah&repo=windows-admin-game&border_color=7c3aed&title_color=a855f7&icon_color=22d3ee&text_color=c9c4e8&bg_color=0a0a0e"/>
       </a>
     </td>
   </tr>
