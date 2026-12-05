@@ -267,9 +267,9 @@
 <!-- ========================================================= -->
 
 
-
+<h2 align="center">🛡️ Pentesting Tools</h2>
 <p align="center">
-  ## 🛡️ Pentesting Tools
+  
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
   <img src="https://img.shields.io/badge/Nmap-004A7F?style=for-the-badge&logo=linux&logoColor=white" />
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
@@ -282,7 +282,7 @@
   <img src="https://img.shields.io/badge/Suricata-EF3B2D?style=for-the-badge&logo=linux&logoColor=white" />
 </p>
 
-## 📊 GitHub Statistics
+<h2 align="center"> 📊 GitHub Statistics</h2>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=moskysarah&theme=tokyonight&hide_border=true" width="70%" />
@@ -292,7 +292,7 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moskysarah&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </p> -->
 
-## 💻 Technologies & Tools
+<h2 align="center💻 Technologies & Tools</h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,php,mysql,linux,windows,git,github,vscode" />
